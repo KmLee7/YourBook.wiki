@@ -5,5 +5,5 @@ Welcome to the YourBook wiki!
 
 [YourBook Live Link](link)
 
-* [MVP List]()
-* [Schema] ()
+* [MVP List](https://github.com/KmLee7/YourBook/wiki/MVP-List)
+* [Schema](https://github.com/KmLee7/YourBook/wiki/Schema)
