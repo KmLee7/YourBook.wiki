@@ -14,10 +14,10 @@
  * Users can view list of posts
  * Logged-in users can edit existing posts
 
-# 4. Likes
+## 4. Likes
  * Logged-in users can like posts
  * Like count will be displayed for each post
 
-# 5. Dashboard and Profile
+## 5. Dashboard and Profile
  * Users have private dashboard of other user's posts
  * Users have public profile of their own posts
