@@ -13,9 +13,21 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 ```
-``` ruby
- * index on email, unique: true
- * index on session_token, unique: true
-```
 
+ * ``` ruby index on email, unique: true ```
+ * ``` ruby index on session_token, unique: true ```
+
+
+## Posts
+
+``` ruby
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| content     | text      | not null              |
+| user_id     | integer   | not null, indexed     |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+```
 
