@@ -1,39 +1,38 @@
 ``` js
 {
   entities: {
-    chirps: {
+    posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "YourBook is a clone of facebook",
+        authorId: 7,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        body: "do you have a YourBook",
+        authorId: 8,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "Follow your friends on YourBook",
+        authorId: 9,
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      7: {
+        id: 7,
+        username: "my_space",       
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      9: {
+        id: 9,
+        username: "my_book",
       }
     },
     likes: {
         1: {
            id: 1, 
            userId: 2,
-           chirpId: 1
+           postId: 3
         }
     }
   },
@@ -42,9 +41,9 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username or password, please try again"],
+    postForm: ["Post body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 9 }
 }
 ```
