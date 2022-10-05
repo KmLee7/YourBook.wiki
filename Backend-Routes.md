@@ -4,11 +4,11 @@
 ```//home page```
 ## API Endpoints
 
-```users```
+`users`
    * ```GET /api/users``` - returns the user information of displayed listing and for the User Search feature
    * ```POST /api/users``` - sign up
-``
-```session```
+
+`session`
    * ```POST /api/session``` - log in
    * ```DELETE /api/session``` - log out
 ``
