@@ -9,7 +9,6 @@
    * ```PostIndex```
       * ```PostIndexItem```
 * ```/users/:userId```
-   * ```ProfileComponent```
    * ```PostIndex```
       * ```PostIndexItem```
 * ```/posts/new```
