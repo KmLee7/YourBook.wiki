@@ -11,14 +11,14 @@
 `session`
    * ```POST /api/session``` - log in
    * ```DELETE /api/session``` - log out
-``
-```posts```
+
+`posts`
    * ```GET /api/posts``` - returns relevant posts
    * ```GET /api/posts/:id``` - returns a post
    * ```POST /api/posts``` - creates a post
    * ```PUT /api/posts/:id``` - edit a post
    * ```DELETE /api/posts/:id``` - delete a post
-``
-```likes```
+
+`likes`
    * ```POST /api/likes``` - like a post
    * ```DELETE /api/likes/:id``` - remove like from liked post
