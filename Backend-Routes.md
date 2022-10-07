@@ -1,12 +1,11 @@
 # Backend Routes
-## HTML
-- ```GET /``` - ```StaticPagesController#root```
-```//home page```
+
 ## API Endpoints
 
 `users`
-   * ```GET /api/users``` - returns the user information of displayed listing and for the User Search feature
+   * ```GET /api/users``` - returns the users information of displayed listing
    * ```POST /api/users``` - sign up
+   * ```GET /api/users/:id``` - returns the user information of searched user
 
 `session`
    * ```POST /api/session``` - log in
