@@ -1,6 +1,6 @@
 # MVP List
 
-#### YourBook, a Facebook clone, is a social media application that allows users to publicly share their thoughts that can be viewed and liked by other users.
+YourBook, a Facebook clone, is a social media application that allows users to publicly share their thoughts that can be viewed and liked by other users.
 
 ## 1. Hosting on Heroku (Not yet)
 
