@@ -5,7 +5,7 @@
 `users`
    * ```GET /api/users``` - returns the users information of displayed listing
    * ```POST /api/users``` - sign up
-   * ```GET /api/users/:id``` - returns the user information of searched user
+   * ```GET /api/users/:id``` - returns the user information of a user
 
 `session`
    * ```POST /api/session``` - log in
