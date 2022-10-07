@@ -21,13 +21,13 @@
 
 ## Posts
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| ```id```    | integer   | not null, primary key |
-| content     | text      | not null              |
-| user_id     | integer   | not null, indexed     |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+|   column name   | data type | details               |
+|-----------------|-----------|-----------------------|
+| ```id```        | integer   | not null, primary key |
+| ```content```   | text      | not null              |
+| ```user_id```   | integer   | not null, indexed     |
+| ```created_at```| datetime  | not null              |
+| ```updated_at```| datetime  | not null              |
 
 * ``` user_id ``` references to ``` users ```
 * indexed at ``` user_id ```
