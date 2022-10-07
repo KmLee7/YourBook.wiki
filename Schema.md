@@ -15,22 +15,22 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* ``` ruby index on email, unique: true ```
-* ``` ruby index on session_token, unique: true ```
+* index on ``` email, unique: true ```
+* index on ``` session_token, unique: true ```
 
 
 ## Posts
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| ```id```    | integer   | not null, primary key |
 | content     | text      | not null              |
 | user_id     | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* ``` user_id is a foreign key ```
-* ``` indexed at user_id ```
+* ``` user_id ``` references to ``` users ```
+* indexed at ``` user_id ```
 
 
 ## Likes
@@ -43,8 +43,8 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-* ``` ruby post_id is a foreign key ```
-* ``` ruby user_id is a foreign key ```
-* ``` ruby indexed at post_id ```
-* ``` ruby indexed at user_id ```
+* ``` post_id ``` references to ``` posts```
+* ``` user_id ``` references to ``` users ```
+* indexed at ``` post_id ```
+* indexed at ``` user_id ```
 
