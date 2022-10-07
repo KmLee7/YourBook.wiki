@@ -21,7 +21,6 @@
 
 ## Posts
 
-``` ruby
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -29,14 +28,13 @@
 | user_id     | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-```
+
 * ``` ruby user_id is a foreign key ```
 * ``` ruby indexed at user_id ```
 
 
 ## Likes
 
-``` ruby
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -44,7 +42,6 @@
 | user_id     | integer   | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
-```
 
 * ``` ruby post_id is a foreign key ```
 * ``` ruby user_id is a foreign key ```
