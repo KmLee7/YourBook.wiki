@@ -29,11 +29,11 @@
       }
     },
     likes: {
-        1: {
-           id: 1, 
-           userId: 2,
-           postId: 3
-        }
+      1: {
+        id: 1, 
+        userId: 2,
+        postId: 3
+      }
     }
   },
   ui: {
