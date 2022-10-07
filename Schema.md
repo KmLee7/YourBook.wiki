@@ -1,7 +1,7 @@
 ## PostgreSQL Database Schema
 
 ## Users
-```
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-```
+
 * ``` ruby index on email, unique: true ```
 * ``` ruby index on session_token, unique: true ```
 
@@ -29,8 +29,8 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* ``` ruby user_id is a foreign key ```
-* ``` ruby indexed at user_id ```
+* ``` user_id is a foreign key ```
+* ``` indexed at user_id ```
 
 
 ## Likes
