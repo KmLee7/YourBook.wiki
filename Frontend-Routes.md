@@ -10,7 +10,7 @@
       * ```PostIndexItem```
 * ```/users/:userId```
    * ```PostIndex```
-      * ```PostForm
+      * ```PostForm```
       * ```PostIndexItem```
 * ```/posts/:postId```
    * ```PostShow```
